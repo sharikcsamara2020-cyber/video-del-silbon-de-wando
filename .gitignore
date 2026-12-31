@@ -1,0 +1,16 @@
+# paquetes instalados y temporales
+node_modules/
+__pycache__/
+*.pyc
+.env*
+# videos, imágenes y audio generados (se vuelven a crear con los scripts)
+*.mp4
+*.log
+*.ok
+*.npy
+data/*.wav
+*/data/*.wav
+out/*
+*/out/*
+!out/*.txt
+!*/out/*.txt
